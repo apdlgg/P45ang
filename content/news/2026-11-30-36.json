@@ -1,0 +1,8 @@
+{
+  "date": "2026-11-30",
+  "title": "안드로이드 악성코드 'Godfather Tech', 은행 182곳·암호화폐 앱 38개 위장하고 AI로 부유한 피해자 선별",
+  "source": "thehackernews.com",
+  "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+  "note": "CloudSEK가 외부에 노출된 개발 폴더를 발견해서, 56개국 은행 182곳과 암호화폐·결제 앱 38개를 흉내 내는 상업용 안드로이드 악성코드 키트의 구조가 드러났다. 이 악성코드는 접근성 권한을 받아 정상 앱 위에 가짜 로그인 화면을 띄워 계정과 OTP를 빼내고, 피해자 문자를 대형 언어 모델(LLM)에 보내 재산 규모를 추정한 뒤 돈이 많은 피해자부터 노린다.",
+  "tag": "#안드로이드악성코드"
+}
