@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-11",
+  "title": "Microsoft, HTTP 요청 하나로 서버를 장악하는 ASP.NET 결함 'NemesIIS' 패치",
+  "source": "X",
+  "url": "https://x.com/TheHackersNews/status/2130557238133862509",
+  "note": "URL 경로에 넣은 특수 문자가 ASP.NET이 자동으로 만들어 컴파일하는 소스 코드에 그대로 들어가서, 서버가 공격자의 코드를 실행하게 된다. Searchlight Cyber 연구원이 OpenAI 모델과 함께 찾아냈고, 패치 하루 뒤 약 1,437개 조직의 서버 2,261대가 공격받았다.",
+  "tag": "#원격코드실행"
+}
