@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-27",
+  "title": "Cisco 방화벽 VPN에 CVSS 10점 결함, 로그인 없이 root 권한 코드 실행돼 실제 악용",
+  "source": "X",
+  "url": "https://x.com/TheHackersNews/status/2133274154493489300",
+  "note": "Cisco ASA·FTD 방화벽의 VPN 웹 서버 결함으로, 인증 없이 원격에서 root 권한 코드를 실행하거나 장비를 멈출 수 있다. 수정은 9월 보안 강화 릴리스에 이미 들어갔지만, 12월에야 별도 CVE가 붙었다.",
+  "tag": "#원격코드실행"
+}
