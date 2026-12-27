@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-27",
+  "title": "PaperCut 인쇄 관리 서버 제로데이 여러 개 실제 악용, Anthropic 연구팀이 Claude로 공격 재현",
+  "source": "X",
+  "url": "https://x.com/TheHackersNews/status/2096139712977392022",
+  "note": "PaperCut은 인터넷에 노출된 NG/MF 인쇄 관리 서버의 제로데이 여러 개가 실제 공격에 쓰이고 있다고 경고했다. Anthropic 보안 연구팀이 수상한 활동을 발견하고, Claude로 공격 방법을 찾아 실험 환경에서 재현했다. 수정 버전은 12월 28일 나올 예정이다.",
+  "tag": "#원격코드실행"
+}
