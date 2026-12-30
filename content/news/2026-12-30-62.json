@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-30",
+  "title": "Google, 직원 자격증명 악용으로 Gemini 4 모델 코드 일부가 외부에 복사됐다고 공식 발표",
+  "source": "X",
+  "url": "https://x.com/the_cyber_news/status/2137951379348222408?2N=OWQ0Ifg2X1hQzW74goE&s=46",
+  "note": "직원 자격증명과 관련된 취약점 때문에 공격자가 Google 클라우드의 테스트 환경에 들어왔고, 이미 공개된 Gemini 4 Hydrogen·Carbon 모델의 코드를 복사해 갔다. Google은 고객·사용자 데이터나 학습 데이터에 접근한 흔적은 없고, 모델이 변조되지도 않았다고 밝혔다. 공격자의 접근은 이미 차단됐다.",
+  "tag": "#침해사고"
+}
